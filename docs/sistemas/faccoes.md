@@ -26,7 +26,7 @@ A semana vai de segunda a domingo. As facções disputam **7 categorias**; a fac
 | Monstros da [Invasão Noturna de Prontera](../eventos/automaticos.md#invasao-noturna-de-prontera) | 1 |
 
 - **Abate no PvP:** não conta alguém do mesmo IP nem da sua própria facção, e o mesmo alvo só conta 1 vez a cada 5 minutos.
-- **Eventos vencidos:** vencer Dados, Bombring, Resta 1, Combate dos Cubos, Pique-gema, Detetive, sobreviver no Pique-pega, acertar no Disfarce, caçar o último Cogumelo Negro, ser o primeiro a acertar uma pergunta do Quiz, vencer uma luta da Copa Lothus ou a Guerra de Facção.
+- **Eventos vencidos:** vencer Destino das Cartas, Bombring, Resta 1, Combate dos Cubos, Pique-gema, Detetive, sobreviver no Pique-pega, acertar no Disfarce, caçar o último Cogumelo Negro, ser o primeiro a acertar uma pergunta do Quiz, vencer uma luta da Copa Lothus ou a Guerra de Facção.
 - Veja o placar ao vivo em `@faccao` → **Placar por categoria**. O servidor avisa quem está na frente às 11h40, 15h40, 18h40 e 21h40.
 
 ### Seus pontos pessoais

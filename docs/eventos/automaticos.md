@@ -20,7 +20,7 @@ No domingo não tem o Papai Noel das 10h, o Quiz das 10h30 nem o Disfarce das 11
 ## À noite (19h às 22h)
 
 Os eventos da noite **mudam todo mês** (rotação mensal). Todo mês ficam: o [Evento dos Cristais](cristais.md) (**domingo, quarta e sábado às 20h**), o [Torneio de Duelo de Cartas](../sistemas/duelo-cartas.md#torneio-semanal) (**sábado às 21h15**), o [Battleground](battleground.md) (**segunda, terça, quinta e sexta às 21h40**), o Disfarce, o Quiz, a Caça ao Cogumelo, a Invasão de Cristais, as loterias e a [Guerra de Facção](../sistemas/faccoes.md#guerra-de-faccao) (última sexta do mês, 21h).
-Dos outros dezesseis (Resta 1, Dados, Bombring, Pique-pega, [Detetive](detetive.md), [Pique-gema 3x3](pique-gema.md), [Combate dos Cubos](combate-dos-cubos.md) e os nove eventos novos: [Batatinha Frita](#batatinha-frita-1-2-3), [Chão que Cai](#chao-que-cai), [Infectados](#infectados), [Prop Hunt](#prop-hunt), [Captura da Bandeira](#captura-da-bandeira), [Forca](#forca), [Seja o MVP](#seja-o-mvp), [Extração](#extracao) e [Rei do Emperium](#rei-do-emperium)), **4 entram em cada mês**: sempre um entre Pique-gema e Combate dos Cubos (eles se alternam) e três dos outros, dando a vez a quem ficou de fora no mês anterior.
+Dos outros dezesseis (Resta 1, [Destino das Cartas](#destino-das-cartas), Bombring, Pique-pega, [Detetive](detetive.md), [Pique-gema 3x3](pique-gema.md), [Combate dos Cubos](combate-dos-cubos.md) e os nove eventos novos: [Batatinha Frita](#batatinha-frita-1-2-3), [Chão que Cai](#chao-que-cai), [Infectados](#infectados), [Prop Hunt](#prop-hunt), [Captura da Bandeira](#captura-da-bandeira), [Forca](#forca), [Seja o MVP](#seja-o-mvp), [Extração](#extracao) e [Rei do Emperium](#rei-do-emperium)), **4 entram em cada mês**: sempre um entre Pique-gema e Combate dos Cubos (eles se alternam) e três dos outros, dando a vez a quem ficou de fora no mês anterior.
 Os horários são 19h, 19h30, 20h e 21h (ou 21h15 depois dos Cristais). A troca é no dia 1, com aviso no servidor. A **Agenda de Eventos** mostra a semana do mês e a opção **Rotação do mês**.
 
 **Novembro de 2026:** Combate dos Cubos, Bombring, Pique-pega e Dados.
@@ -32,7 +32,7 @@ Os horários são 19h, 19h30, 20h e 21h (ou 21h15 depois dos Cristais). A troca 
 | :package: [Combate dos Cubos](combate-dos-cubos.md) | 1º: 100 Bandeiras + 75 Moedas de Loki + 20 Moedas Douradas + 1 Caixa Misteriosa; 2º e 3º também ganham |
 | :gem: [Pique-gema 3x3](pique-gema.md) | Vitória: 60 Bandeiras + 40 Moedas de Loki + 10 Moedas Douradas para cada um do time; empate e derrota também ganham |
 | :mag: [Detetive](detetive.md) | Quem resolve o caso: 150 Bandeiras + 100 Moedas de Loki + 30 Moedas Douradas; quem fica até o fim: 20 Bandeiras |
-| :game_die: Dados | 75 Moedas para o vencedor |
+| :black_joker: Destino das Cartas | 75 Moedas para o vencedor |
 | :bomb: Bombring | 75 Moedas para o vencedor |
 | :runner: Pique-pega | 30 Moedas para quem sobrar; 3 por pegada |
 | :traffic_light: Batatinha Frita 1, 2, 3 | 25 Moedas para quem cruzar a linha; o 1º ganha 50 Moedas + 5 Moedas Douradas |
@@ -80,13 +80,14 @@ Vale o **nome oficial em português** do monstro (o mesmo da carta dele, ex.: `P
 90 **Cogumelos Negros** aparecem numa cidade sorteada. Cada um que você derrotar vale **4 Moedas de Loki**, e o servidor anuncia quem caçou e quantos ainda restam.
 A caça acaba quando todos forem derrotados, depois de 1 hora ou às 22h. O **Caçador de Cogumelos** (Prontera 136,178) diz em qual cidade eles estão.
 
-## Dados
+## Destino das Cartas
 
 1. Nos 5 minutos antes, digite **`@evento`** (precisa de pelo menos 4 jogadores).
-2. Todos vão para uma sala com **4 caixas**: 1 (noroeste), 2 (nordeste), 3 (sudoeste) e 4 (sudeste). Tem uma placa no meio de cada caixa.
-3. A cada rodada, entre numa caixa. O dado rola de 1 a 4: quem está na caixa sorteada continua, o resto sai.
-4. A cada 4 rodadas vem uma pergunta de **Verdadeiro** (caixas da esquerda, 1 e 3) ou **Falso** (caixas da direita, 2 e 4).
-5. O último que sobrar ganha **75 Moedas de Loki** pelo correio. Se ninguém sobrar, não tem vencedor.
+2. Todos vão para uma sala e ficam **parados em fila**.
+3. Um por vez, numa ordem sorteada, cada jogador tira uma **carta de tarô**, que aparece em cima da cabeça dele (O Louco, O Mago, A Sacerdotisa, A Carruagem, A Força, Os Enamorados, A Roda da Fortuna, O Enforcado, A Morte, A Temperança, O Diabo, A Torre, A Estrela ou O Sol).
+4. Quem tirar **A Morte** é eliminado e volta para onde estava. Com qualquer outra carta, continua no jogo. Se uma volta inteira passar sem ninguém sair, A Morte fica mais provável.
+5. Não tem limite de tempo: vai até sobrar um. Quem sai da sala ou desconecta é eliminado.
+6. O último que sobrar ganha **75 Moedas de Loki** pelo correio.
 
 ## Bombring
 

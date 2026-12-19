@@ -2,6 +2,16 @@
 
 Tudo o que entrou no servidor, do mais novo para o mais antigo.
 
+## 19/12/2026
+
+- :dagger: **Faca do Aprendiz:** todo personagem novo já começa com ela equipada, com ATQ +20, AGI +20 e DES +20. [Começando](primeiros-passos/comecando.md#pack-inicial-todo-personagem-novo)
+- :haircut: **Correção:** na criação de personagem, alguns penteados mostravam um ícone e davam outro cabelo. Agora o ícone é o cabelo que o personagem recebe.
+- :musical_note: **Correção:** as músicas clássicas do jogo voltaram. Atualize pelo patcher.
+
+## 17/12/2026
+
+- :black_joker: **Destino das Cartas** no lugar do Evento dos Dados: todos parados em fila, cada um tira uma carta de tarô por vez e quem tirar A Morte sai. O último que sobrar ganha 75 Moedas de Loki. [Eventos automáticos](eventos/automaticos.md#destino-das-cartas)
+
 ## 11/11/2026
 
 - :zzz: **AFK:** quem fica 1 minuto parado agora ganha um balão de AFK em cima da cabeça no lugar do "zzz". O balão aparece junto com os chapéus (não tira nenhum) e some na hora em que você se mexe. [Serviços](sistemas/servicos.md#jogador-parado-afk)

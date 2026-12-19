@@ -16,6 +16,8 @@ Ao sair da ilha, seu ponto de retorno passa a ser Prontera.
 
 ## Pack inicial (todo personagem novo)
 
+Todo personagem já nasce com a **Faca do Aprendiz** equipada: uma Faca de 3 slots com **ATQ +20, AGI +20 e DES +20**, que serve para todas as classes (menos Taekwon e Justiceiro). Ela não pode ser trocada, vendida, largada nem posta no carrinho.
+
 Cada personagem novo recebe, preso a ele (não dá para trocar, vender nem guardar no armazém):
 
 | Item | Quantidade |

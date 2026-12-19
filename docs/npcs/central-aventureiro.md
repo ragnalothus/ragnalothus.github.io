@@ -58,7 +58,7 @@ Cada NPC explica as regras, mostra o prêmio e o próximo horário, e inscreve q
 | Posição | NPC | O que faz |
 |---|---|---|
 | 68,40 | **Detetive** | Regras, prêmios, próximo horário e inscrição. [Detetive](../eventos/detetive.md) |
-| 68,42 | **Evento dos Dados** | Regras, prêmio, próximo horário e inscrição |
+| 68,42 | **Destino das Cartas** | Regras, prêmio, próximo horário e inscrição |
 | 68,44 | **Bombring** | Regras, prêmio, próximo horário e inscrição |
 | 68,46 | **Quiz** | Regras e horários |
 | 68,48 | **Combate dos Cubos** | Regras, prêmios, próximo horário e inscrição. [Combate dos Cubos](../eventos/combate-dos-cubos.md) |
