@@ -4,6 +4,7 @@ Tudo o que entrou no servidor, do mais novo para o mais antigo.
 
 ## 20/12/2026
 
+- :key: **Assistente (IA) com a sua chave:** no patcher, dá para usar a sua própria chave grátis do Gemini e perguntar sem o limite diário. [Passo a passo](primeiros-passos/assistente-ia.md#sua-propria-chave-do-gemini)
 - :musical_note: **Patcher:** toca a música clássica do jogo (Theme of Prontera), com o botão **Música ligada/desligada** no canto. A janela agora se ajusta a telas menores e o botão **Jogar** fica em primeiro.
 - :envelope: **Converse com o Assistente por mensagem privada:** mande uma mensagem privada para **Assistente** e a conversa acontece na janela de mensagem, como com um jogador. [Assistente (IA)](primeiros-passos/assistente-ia.md)
 - :speech_balloon: **Assistente (IA) em janela:** digite só `@ia` para abrir a janela do Assistente com as suas conversas salvas: continue uma conversa antiga (ele lembra dela mesmo depois de relogar), comece uma nova ou apague as que não quer mais. [Assistente (IA)](primeiros-passos/assistente-ia.md)

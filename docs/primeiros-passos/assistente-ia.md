@@ -42,9 +42,35 @@ Dentro da conversa, escreva a pergunta, espere o "Pensando..." e a resposta apar
 - **Pela mensagem privada e pelo chat (`@ia <pergunta>`)**, relogou, a conversa começa do zero. No patcher, a conversa zera depois de 30 minutos sem perguntar.
 - Se ele precisar do seu nível ou da sua classe para ajudar, ele pergunta.
 
+## Sua própria chave do Gemini
+
+**Opcional.** No patcher, você pode usar a **sua própria chave grátis** do Gemini (a inteligência artificial do Google). Com ela, as suas perguntas no patcher **não contam no limite diário** do servidor.
+
+### Como pegar a chave (grátis, uns 2 minutos)
+
+1. Abra **[aistudio.google.com](https://aistudio.google.com)** e entre com a sua conta Google. Na primeira vez, aceite os termos.
+2. No menu da esquerda, clique em **Get API key**.
+3. Clique em **Create API key**. Se ele pedir um projeto, escolha o que aparecer ou deixe criar um novo.
+4. Copie a chave que aparecer. Ela começa com **AIza**.
+
+### Como usar no patcher
+
+1. Clique em **Perguntar à IA**.
+2. Embaixo do chat, clique em **Usar a minha chave do Gemini (opcional)**.
+3. Cole a chave e clique em **Salvar**. Pronto: o botão passa a dizer "Usando a sua chave do Gemini".
+
+Para voltar para a IA do servidor, abra o mesmo botão e clique em **Apagar chave**.
+
+!!! warning "Cuidado com a chave"
+    - A chave é como uma senha da sua conta Google para a IA: **não mande para ninguém** (nem para a equipe).
+    - Ela fica guardada **só no seu computador**, dentro do patcher. O servidor só usa a chave na hora de responder a sua pergunta e não guarda.
+    - O plano grátis do Google tem um limite de perguntas por dia. Se passar, o assistente avisa; apague a chave para voltar para a IA do servidor.
+    - No plano grátis, o Google pode usar as conversas para melhorar a IA dele.
+    - Por enquanto a chave própria vale **só no patcher** (o `@ia` dentro do jogo usa a IA do servidor).
+
 ## Limites
 
-- **Até 60 perguntas por dia** por conta (no patcher, por conexão).
+- **Até 60 perguntas por dia** por conta (no patcher, por conexão). Com a [sua própria chave](#sua-propria-chave-do-gemini), o patcher não tem esse limite.
 - No jogo, **uma pergunta por vez** e 10 segundos entre uma e outra.
 - Ele **pode errar**, principalmente em perguntas vagas. Na dúvida, confira nesta wiki ou chame um GM no Discord.
 - As perguntas são respondidas por um serviço de inteligência artificial do Google. **Não escreva dados pessoais** (nome, telefone, senha) nas perguntas.
