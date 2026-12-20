@@ -4,7 +4,9 @@ O **Assistente** é uma inteligência artificial do Ragnalothus para conversar s
 
 ## Como usar
 
-**No jogo:** digite `@ia` e a sua pergunta no chat. A resposta chega no chat em alguns segundos, em azul.
+**No jogo, em janela:** digite só `@ia`. Abre uma janela de conversa: escreva a pergunta, espere o "Pensando..." e a resposta aparece na própria janela. Depois escolha **Perguntar de novo** para continuar ou **Sair**.
+
+**No jogo, pelo chat:** digite `@ia` e a pergunta. A resposta chega no chat em alguns segundos, em azul.
 
 ```
 @ia sou cavaleiro nível 50, onde farmo zeny?

@@ -2,6 +2,10 @@
 
 Tudo o que entrou no servidor, do mais novo para o mais antigo.
 
+## 20/12/2026
+
+- :speech_balloon: **Assistente (IA) em janela:** digite só `@ia` para abrir uma janela de conversa com o Assistente: pergunte, leia a resposta e continue com **Perguntar de novo**, sem a resposta se misturar com o chat. [Assistente (IA)](primeiros-passos/assistente-ia.md)
+
 ## 19/12/2026
 
 - :robot: **Assistente (IA):** converse sobre o jogo e tire dúvidas (onde upar, onde farmar zeny, itens, monstros, drops, caixas, habilidades, NPCs e sistemas); ele lembra da conversa até você relogar. Use `@ia <pergunta>` no jogo ou no botão **Perguntar à IA** do patcher. Até 60 perguntas por dia; ele pode errar, na dúvida chame um GM no Discord. [Assistente (IA)](primeiros-passos/assistente-ia.md)
