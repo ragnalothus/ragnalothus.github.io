@@ -4,7 +4,7 @@ Tudo o que entrou no servidor, do mais novo para o mais antigo.
 
 ## 19/12/2026
 
-- :robot: **Assistente (IA):** converse sobre o jogo e tire dúvidas (onde upar, onde farmar zeny, itens, monstros, drops, caixas, habilidades, NPCs e sistemas); ele lembra da conversa até você relogar com `@ia <pergunta>` no jogo ou no botão **Perguntar à IA** do patcher. Até 60 perguntas por dia; ele pode errar, na dúvida chame um GM no Discord. [Comandos](primeiros-passos/comandos.md)
+- :robot: **Assistente (IA):** converse sobre o jogo e tire dúvidas (onde upar, onde farmar zeny, itens, monstros, drops, caixas, habilidades, NPCs e sistemas); ele lembra da conversa até você relogar com `@ia <pergunta>` no jogo ou no botão **Perguntar à IA** do patcher. Até 60 perguntas por dia; ele pode errar, na dúvida chame um GM no Discord. [Assistente (IA)](primeiros-passos/assistente-ia.md)
 - :arrows_counterclockwise: **Patcher:** botões **Recarregar** e **Tentar de novo** quando a conexão cai, sem precisar fechar.
 - :dagger: **Faca do Aprendiz:** todo personagem novo já começa com ela equipada, com ATQ +20, AGI +20 e DES +20. [Começando](primeiros-passos/comecando.md#pack-inicial-todo-personagem-novo)
 - :haircut: **Correção:** na criação de personagem, alguns penteados mostravam um ícone e davam outro cabelo. Agora o ícone é o cabelo que o personagem recebe.
