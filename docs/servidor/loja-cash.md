@@ -16,9 +16,9 @@ A loja de cash só tem **VIP, Agulha e Linha, cupons e visuais**. As caixas não
 
 ## Visuais Limitados (aba Limited)
 
-- **Toda segunda-feira às 20h** a aba Limited recebe **9 visuais novos**.
+- **Toda segunda-feira às 20h** a aba Limited recebe **20 visuais novos**.
 - Cada visual custa **10.000** de cash.
-- Um visual que saiu da aba só volta depois de **2 meses**.
+- Um visual que saiu da aba só volta depois de **6 semanas**.
 - Se você já estava online na troca, entre de novo no jogo para ver a lista nova.
 
 Os visuais são os mesmos da [Chapeleira](../sistemas/chapeleira.md): só aparência, sem atributos.

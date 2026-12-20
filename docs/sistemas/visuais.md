@@ -5,7 +5,7 @@ Visuais que só existem no Ragnalothus. Só mudam a aparência (não dão atribu
 **Onde conseguir:**
 
 - **Caixa de Visuais**: dá 1 visual aleatório desta lista (quem abrir é anunciado no servidor). Sai na loja do [Evento de Lançamento](../eventos/lancamento-e-streamers.md) por 100 Moedas de Lançamento.
-- **Aba Limited da loja de cash**: 9 visuais desta lista por semana, trocando toda segunda às 20h. Um visual que saiu só volta depois de 2 meses. [Loja de cash](../servidor/loja-cash.md#visuais-limitados-aba-limited)
+- **Aba Limited da loja de cash**: 20 visuais desta lista por semana, trocando toda segunda às 20h. Um visual que saiu só volta depois de 6 semanas. [Loja de cash](../servidor/loja-cash.md#visuais-limitados-aba-limited)
 - Dá para procurar quem vende com `@ws <nome>`.
 
 **Posição:** dá para usar ao mesmo tempo um visual de cada posição: **Topo** (chapéus, elmos, chifres, orelhas), **Meio** (auras, chakras, anéis em volta do personagem, viseiras e máscaras) e **Baixo** (asas, caudas, balões, cachecóis, lenços, mantos e o que vai nas costas).
