@@ -60,7 +60,9 @@ Prontera não tem mais a música de sempre: quem escolhe o que toca são os joga
     - **uma música: 20.000 zeny**;
     - **a playlist inteira: 200.000 zeny** (todas as músicas dela entram na fila).
 - Se estiver tocando uma música sorteada, o seu pedido **começa na hora**. Senão, ele entra na fila.
-- Com a fila vazia, o tocador **sorteia** uma música de qualquer playlist. O **Theme of Prontera** está na playlist "Clássicos do Ragnarok".
+- Com a fila vazia, o tocador **sorteia** uma música de qualquer playlist. Playlists de agora:
+    - **Clássicos do Ragnarok**: Theme of Prontera e as músicas das outras cidades e lugares famosos (Geffen, Payon, Morroc, Juno, Glast Heim...);
+    - **Hip Hop e R&B 2000s**: 30 sucessos dos anos 2000.
 - Quem pede aparece no aviso de Prontera: "Tocando agora: ... (pedido de Fulano)".
 - A música toca para todo mundo que está em Prontera. Quem chega no meio ouve a música atual desde o começo.
 - Não ouviu nada? Confira se a música do jogo está ligada (`/bgm`) e o volume nas opções.
