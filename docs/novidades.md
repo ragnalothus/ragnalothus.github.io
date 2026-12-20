@@ -4,6 +4,7 @@ Tudo o que entrou no servidor, do mais novo para o mais antigo.
 
 ## 20/12/2026
 
+- :computer_mouse: **Jogo em janela e mouse livre:** o jogo abre em janela (dá para minimizar e tirar o mouse dela) e o "Restringir o mouse na janela" vem desligado. O botão de maximizar não faz nada, para a imagem não esticar. Quem preferir pode mudar no Setup.
 - :key: **Assistente (IA) com a sua chave:** no patcher, dá para usar a sua própria chave grátis do Gemini e perguntar sem o limite diário. [Passo a passo](primeiros-passos/assistente-ia.md#sua-propria-chave-do-gemini)
 - :musical_note: **Patcher:** toca a música clássica do jogo (Theme of Prontera), com o botão **Música ligada/desligada** no canto. A janela agora se ajusta a telas menores e o botão **Jogar** fica em primeiro.
 - :envelope: **Converse com o Assistente por mensagem privada:** mande uma mensagem privada para **Assistente** e a conversa acontece pela mensagem privada, como com um jogador. A conversa fica salva e aparece depois no `@ia`. [Assistente (IA)](primeiros-passos/assistente-ia.md)
