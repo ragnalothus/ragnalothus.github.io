@@ -4,6 +4,7 @@ Tudo o que entrou no servidor, do mais novo para o mais antigo.
 
 ## 20/12/2026
 
+- :musical_note: **Tocador de Música em Prontera:** peça a música que vai tocar em Prontera por 20.000 zeny; com a fila vazia, ele sorteia uma. Prontera não tem mais a música de sempre (o Theme of Prontera está no tocador). Também corrigido: em alguns PCs o jogo ficava sem música. [Tocador de Música](npcs/prontera.md#tocador-de-musica)
 - :tophat: **Visuais Limitados:** a aba Limited da loja de cash agora tem **20 visuais** por semana (eram 9). Um visual que saiu volta depois de 6 semanas. [Loja de cash](servidor/loja-cash.md)
 - :computer_mouse: **Jogo em janela e mouse livre:** o jogo abre em janela (dá para minimizar e tirar o mouse dela) e o "Restringir o mouse na janela" vem desligado. O botão de maximizar não faz nada, para a imagem não esticar. Quem preferir pode mudar no Setup.
 - :key: **Assistente (IA) com a sua chave:** no patcher, dá para usar a sua própria chave grátis do Gemini e perguntar sem o limite diário. [Passo a passo](primeiros-passos/assistente-ia.md#sua-propria-chave-do-gemini)
