@@ -4,7 +4,7 @@ O **Assistente** é uma inteligência artificial do Ragnalothus para conversar s
 
 ## Como usar
 
-**No jogo, por mensagem privada:** mande uma mensagem privada (a mesma de falar com um jogador) para **Assistente**. Abre a janela de conversa e a resposta chega nela, como se ele fosse um jogador. Continue escrevendo na mesma janela.
+**No jogo, por mensagem privada:** mande uma mensagem privada (a mesma de falar com um jogador) para **Assistente**. A resposta chega como mensagem privada do Assistente, como se ele fosse um jogador. Cada login vira uma conversa salva: depois ela aparece no `@ia` com o nome "PM - ...".
 
 **No jogo, conversas salvas:** digite só `@ia`. Abre a janela do Assistente com as **suas conversas salvas**:
 
@@ -38,8 +38,8 @@ Dentro da conversa, escreva a pergunta, espere o "Pensando..." e a resposta apar
 ## Conversa
 
 - Ele **lembra do que foi falado** (as últimas perguntas e respostas). Dá para continuar o assunto: "e no nível 70?", "e um mapa mais fácil?".
-- **Na janela (`@ia`)**, as conversas ficam salvas na conta: dá para voltar nelas outro dia.
-- **Pela mensagem privada e pelo chat (`@ia <pergunta>`)**, relogou, a conversa começa do zero. No patcher, a conversa zera depois de 30 minutos sem perguntar.
+- **Na janela (`@ia`) e pela mensagem privada**, as conversas ficam salvas na conta: dá para voltar nelas outro dia pelo `@ia`. A mensagem privada começa uma conversa nova a cada login.
+- **Pelo chat (`@ia <pergunta>`)**, relogou, a conversa começa do zero. No patcher, a conversa zera depois de 30 minutos sem perguntar.
 - Se ele precisar do seu nível ou da sua classe para ajudar, ele pergunta.
 
 ## Sua própria chave do Gemini
