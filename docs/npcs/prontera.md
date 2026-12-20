@@ -48,6 +48,7 @@ Fica em 23 cidades, ao lado da entrada da Sala VIP.
 - **Cavernas:** 1º andar, separadas por dificuldade (iniciante, intermediária e avançada). **Grátis até o nível 90**, 5.000 zeny acima.
 - **Especiais:** Geffenia (sem a quest O Sinal), Ninho de Nidhogg (Sombra de Nidhogg) e [Laboratório Proibido](../sistemas/laboratorio-proibido.md) (nível 90+), cobrados como caverna.
 - Poringlândia fica nas cavernas de iniciante.
+- **Vila dos Orcs** (Orc Lady) fica nas de iniciante e o **Campo dos High Orcs**, nas intermediárias. Na Teleportadora VIP os dois ficam juntos em "Orcs (Campos de Geffen)".
 - Comodo tem duas cavernas diferentes, cada uma na sua opção: **Caverna de Comodo (Medusa)** e **Caverna de Comodo (Sapo de Thara)**.
 
 A [Teleportadora VIP](sala-vip.md) leva para qualquer andar, de graça.
