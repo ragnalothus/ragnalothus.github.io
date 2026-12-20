@@ -4,6 +4,7 @@ Tudo o que entrou no servidor, do mais novo para o mais antigo.
 
 ## 20/12/2026
 
+- :arrows_counterclockwise: **Atributos voltam ao virar a primeira classe:** quando o Aprendiz muda de classe, os pontos de atributo voltam para você distribuir de novo. Dá para subir o Aprendiz com tudo em Força. [Guia para iniciantes](primeiros-passos/guia-iniciante.md)
 - :inbox_tray: **Download do patcher na wiki:** nova página [Download e instalação](primeiros-passos/download.md), com o botão para baixar e o passo a passo.
 - :musical_note: **Tocador de Música em Prontera:** escolha a música que vai tocar em Prontera, por playlists: uma música custa 20.000 zeny e a playlist inteira, 200.000; com a fila vazia, ele sorteia uma. Prontera não tem mais a música de sempre (o Theme of Prontera está no tocador). Também corrigido: em alguns PCs o jogo ficava sem música. [Tocador de Música](npcs/prontera.md#tocador-de-musica)
 - :tophat: **Visuais Limitados:** a aba Limited da loja de cash agora tem **20 visuais** por semana (eram 9). Um visual que saiu volta depois de 6 semanas. [Loja de cash](servidor/loja-cash.md)

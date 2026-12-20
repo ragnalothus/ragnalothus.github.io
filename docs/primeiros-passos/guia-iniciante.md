@@ -32,6 +32,9 @@ Cada parte tem o link para a página com todos os detalhes.
 
 Mapa completo de Prontera: [NPCs de Prontera](../npcs/prontera.md).
 
+!!! tip "Aprendiz: tudo em Força até o nível de classe 10"
+    Quando o Aprendiz vira a primeira classe (Espadachim, Mago, Arqueiro, Noviço, Mercador, Gatuno ou Super Aprendiz), os **atributos voltam sozinhos**. Então, de Aprendiz, coloque tudo em Força para subir rápido e distribua do jeito certo depois de mudar de classe.
+
 !!! tip "Erre à vontade até o 80"
     Como o reset é grátis até o nível 80, teste builds sem medo. Depois do 80 ele passa a custar zeny.
 
