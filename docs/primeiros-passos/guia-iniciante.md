@@ -22,7 +22,7 @@ Cada parte tem o link para a página com todos os detalhes.
 
 | NPC | Para quê |
 |---|---|
-| **Mestra das Classes** | Muda de classe de graça e já dá as habilidades de missão |
+| **Mestra das Classes** | Muda de classe de graça, já dá as habilidades de missão e os equipamentos básicos da classe nova |
 | **Curandeira** | Cura, Aumentar Agilidade, Bênção e conserto, grátis |
 | **Teleportadora** | Cidades grátis; cavernas grátis até o nível 90 |
 | **Kafra** | Salva o ponto de retorno, armazém, carrinho, falcão e Peco Peco |
