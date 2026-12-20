@@ -47,4 +47,5 @@ Dentro da conversa, escreva a pergunta, espere o "Pensando..." e a resposta apar
 - **Até 60 perguntas por dia** por conta (no patcher, por conexão).
 - No jogo, **uma pergunta por vez** e 10 segundos entre uma e outra.
 - Ele **pode errar**, principalmente em perguntas vagas. Na dúvida, confira nesta wiki ou chame um GM no Discord.
+- As perguntas são respondidas por um serviço de inteligência artificial do Google. **Não escreva dados pessoais** (nome, telefone, senha) nas perguntas.
 - Ele **não sabe nada de contas**: não vê senhas, emails, personagens de outros jogadores nem nada da administração do servidor. Nunca passe a sua senha para ninguém, nem para ele.
