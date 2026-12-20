@@ -4,6 +4,8 @@ Tudo o que entrou no servidor, do mais novo para o mais antigo.
 
 ## 20/12/2026
 
+- :mag: **Equipamentos já vêm identificados:** armas e armaduras que caem dos monstros (e prêmios de MVP e itens roubados) já chegam identificados, sem precisar de Lupa.
+- :bug: **EXP dos mapas corrigida:** várias cavernas e masmorras davam só 1 de EXP por monstro. Agora dão a EXP certa.
 - :crossed_swords: **Equipamentos básicos ao mudar de classe:** a Mestra das Classes dá a arma da classe nova (arco e flechas para o Arqueiro, vara para o Mago...). Na primeira classe vêm também roupa, sandália e capuz. Uma vez por classe, presos ao personagem.
 - :arrows_counterclockwise: **Atributos voltam ao virar a primeira classe:** quando o Aprendiz muda de classe, os pontos de atributo voltam para você distribuir de novo. Dá para subir o Aprendiz com tudo em Força. [Guia para iniciantes](primeiros-passos/guia-iniciante.md)
 - :inbox_tray: **Download do patcher na wiki:** nova página [Download e instalação](primeiros-passos/download.md), com o botão para baixar e o passo a passo.
