@@ -4,7 +4,8 @@ Ragnalothus é um servidor de Ragnarok Online **pré-renovação**, nível máxi
 com rates médias, muito conteúdo liberado sem quests chatas e sistemas próprios.
 
 !!! tip "Novo por aqui?"
-    Comece pela página [Começando](primeiros-passos/comecando.md): ela explica a Ilha do Noviço, o pack inicial
+    Para instalar, veja [Download e instalação](primeiros-passos/download.md) (tem o botão para baixar o patcher).
+    Depois, comece pela página [Começando](primeiros-passos/comecando.md): ela explica a Ilha do Noviço, o pack inicial
     e o presente de boas-vindas.
 
 ## Resumo
