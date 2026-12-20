@@ -4,7 +4,7 @@ Tudo o que entrou no servidor, do mais novo para o mais antigo.
 
 ## 20/12/2026
 
-- :speech_balloon: **Assistente (IA) em janela:** digite só `@ia` para abrir uma janela de conversa com o Assistente: pergunte, leia a resposta e continue com **Perguntar de novo**, sem a resposta se misturar com o chat. [Assistente (IA)](primeiros-passos/assistente-ia.md)
+- :speech_balloon: **Assistente (IA) em janela:** digite só `@ia` para abrir a janela do Assistente com as suas conversas salvas: continue uma conversa antiga (ele lembra dela mesmo depois de relogar), comece uma nova ou apague as que não quer mais. [Assistente (IA)](primeiros-passos/assistente-ia.md)
 
 ## 19/12/2026
 

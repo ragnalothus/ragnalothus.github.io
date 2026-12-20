@@ -27,7 +27,7 @@ Comandos que qualquer jogador pode usar.
 | `@arena` | Entra na fila da [Arena Lothus](../eventos/arena-lothus.md) |
 | `@arena sair` | Sai da fila da Arena Lothus |
 | `@torres` | Dentro da Arena: vida das torres e cristais de pé |
-| `@ia` | Abre uma janela de conversa com o [Assistente (IA)](assistente-ia.md) |
+| `@ia` | Abre a janela do [Assistente (IA)](assistente-ia.md) com as suas conversas salvas: continuar, começar outra ou apagar |
 | `@ia <pergunta>` | Conversa com o [Assistente (IA)](assistente-ia.md): onde upar, onde farmar zeny, itens, monstros, drops, caixas, habilidades e sistemas do servidor. A resposta chega no chat em alguns segundos; ele lembra da conversa até você relogar (até 60 perguntas por dia) |
 | `@die` | Mata o seu personagem |
 | `@autoloot`, `@alootid`, `@autoloottype` | Pega os itens que caem dos monstros automaticamente |

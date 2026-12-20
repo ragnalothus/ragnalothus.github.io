@@ -4,7 +4,13 @@ O **Assistente** é uma inteligência artificial do Ragnalothus para conversar s
 
 ## Como usar
 
-**No jogo, em janela:** digite só `@ia`. Abre uma janela de conversa: escreva a pergunta, espere o "Pensando..." e a resposta aparece na própria janela. Depois escolha **Perguntar de novo** para continuar ou **Sair**.
+**No jogo, em janela:** digite só `@ia`. Abre a janela do Assistente com as **suas conversas salvas**:
+
+- **Nova conversa:** começa um assunto do zero.
+- **Uma conversa antiga** (com a data e o começo da primeira pergunta): mostra onde vocês pararam e continua de lá, mesmo depois de relogar.
+- **Apagar uma conversa:** some com ela da lista.
+
+Dentro da conversa, escreva a pergunta, espere o "Pensando..." e a resposta aparece na própria janela. Depois escolha **Perguntar de novo**, **Voltar às conversas** ou **Sair**. A lista mostra as 8 conversas mais recentes da conta.
 
 **No jogo, pelo chat:** digite `@ia` e a pergunta. A resposta chega no chat em alguns segundos, em azul.
 
@@ -30,7 +36,8 @@ O **Assistente** é uma inteligência artificial do Ragnalothus para conversar s
 ## Conversa
 
 - Ele **lembra do que foi falado** (as últimas perguntas e respostas). Dá para continuar o assunto: "e no nível 70?", "e um mapa mais fácil?".
-- **Relogou, a conversa começa do zero.** No patcher, a conversa zera depois de 30 minutos sem perguntar.
+- **Na janela (`@ia`)**, as conversas ficam salvas na conta: dá para voltar nelas outro dia.
+- **Pelo chat (`@ia <pergunta>`)**, relogou, a conversa começa do zero. No patcher, a conversa zera depois de 30 minutos sem perguntar.
 - Se ele precisar do seu nível ou da sua classe para ajudar, ele pergunta.
 
 ## Limites
