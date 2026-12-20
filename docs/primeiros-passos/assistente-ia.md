@@ -48,9 +48,9 @@ Dentro da conversa, escreva a pergunta, espere o "Pensando..." e a resposta apar
 
 ### Como pegar a chave (grátis, uns 2 minutos)
 
-1. Abra **[aistudio.google.com](https://aistudio.google.com)** e entre com a sua conta Google. Na primeira vez, aceite os termos.
-2. No menu da esquerda, clique em **Get API key**.
-3. Clique em **Create API key**. Se ele pedir um projeto, escolha o que aparecer ou deixe criar um novo.
+1. Abra **[aistudio.google.com/apikey](https://aistudio.google.com/apikey)** e entre com a sua conta Google. Na primeira vez, aceite os termos.
+2. Clique em **Criar chave de API** (em inglês: **Create API key**). Se não achar, procure no menu da esquerda por **Chaves de API** / **Get API key** (às vezes fica escondido no botão de menu ☰ ou em **Painel / Dashboard**).
+3. Se ele pedir um projeto, escolha o que aparecer ou deixe criar um novo.
 4. Copie a chave que aparecer. Ela começa com **AIza**.
 
 ### Como usar no patcher
