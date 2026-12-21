@@ -14,7 +14,7 @@ O Hobota fica na [Central do Aventureiro](../npcs/central-aventureiro.md). Cada 
 | Elite | 91 | 250 | 1.500.000 | 5 |
 
 - **Antes de aceitar**, o Hobota mostra os 3 monstros e o prêmio completo: EXP de base, EXP de classe, zeny e Pontos de Missão. A EXP é a mesma de todos os monstros pedidos somados (ex.: 100 Porings = a EXP de 100 Porings).
-- Depois de aceitar, as 3 caças ficam no seu **diário de missões**, no canto direito da tela, com a contagem de cada monstro. Quando as 3 estiverem completas, volte ao Hobota para entregar.
+- Depois de aceitar, as 3 caças ficam no seu **diário de missões**, no canto direito da tela, com a contagem de cada monstro. Cada abate também aparece no chat e em cima do seu personagem (ex.: Poring: 12/100). Quando as 3 estiverem completas, volte ao Hobota para entregar.
 - **Uma missão a cada 8 horas por conta**, em um personagem por vez.
 - **Em grupo:** o líder pega a missão e todo o grupo (online, perto dele e sem outra missão) recebe a mesma. Abates de membros do grupo na mesma tela contam para todos. Sair do grupo não cancela a missão.
 - **Bônus de grupo:** +1 Ponto de Missão a cada 2 membros.
@@ -42,7 +42,7 @@ A EXP de cada missão aparece na lista do Quadro, antes de você escolher.
 
 ### Entregas
 
-Traga todos os itens de uma vez.
+Diga quantos itens quer entregar (mínimo 20): a EXP é calculada na hora, proporcional à quantidade. A tabela mostra a EXP de cada lote.
 
 | Itens | Nível | EXP de base | EXP de classe |
 |---|---|---|---|
@@ -65,7 +65,7 @@ Traga todos os itens de uma vez.
 
 ### Caças
 
-Escolha o monstro e a quantidade: **50, 100 ou 150**. A EXP abaixo é para 50; 100 dá o dobro e 150 o triplo. Abates do seu grupo no mesmo mapa e na mesma tela contam.
+Escolha o monstro e a quantidade: **50, 100 ou 150**. A EXP abaixo é para 50; 100 dá o dobro e 150 o triplo. Abates do seu grupo no mesmo mapa e na mesma tela contam. A caça fica no seu **diário de missões**, no canto direito da tela (ex.: 12/100), e cada abate aparece no chat e em cima do seu personagem.
 
 | Monstro | Nível | EXP de base (50) | EXP de classe (50) |
 |---|---|---|---|
