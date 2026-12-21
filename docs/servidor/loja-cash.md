@@ -25,7 +25,7 @@ Os visuais são os mesmos da [Chapeleira](../sistemas/chapeleira.md): só aparê
 
 ### Provador de Visuais
 
-Quer ver como fica antes de comprar? Fale com o **Provador de Visuais** na Central do Aventureiro. Ele mostra os visuais da aba Limited da semana e veste o que você escolher no seu personagem, só para ver (nada é equipado). A lista dele troca junto com a aba toda segunda. Ao sair, sua aparência volta ao normal.
+Quer ver como fica antes de comprar? Fale com o **Provador de Visuais** em Prontera, ao lado da Lotérica. Ele mostra os visuais da aba Limited da semana e veste o que você escolher no seu personagem, só para ver (nada é equipado). A lista dele troca junto com a aba toda segunda. Ao sair, sua aparência volta ao normal.
 
 ## Como conseguir cash (ROPs)
 
