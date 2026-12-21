@@ -4,6 +4,7 @@ Tudo o que entrou no servidor, do mais novo para o mais antigo.
 
 ## 21/12/2026
 
+- :dress: **Provador de Visuais:** novo NPC na Central do Aventureiro que veste no seu personagem, só para ver, os visuais da aba Limited da loja de cash. [Loja de Cash](servidor/loja-cash.md#provador-de-visuais)
 - :sparkles: **Encantadora grátis até o nível 80:** até o nível 80 o encanto de arma não custa zeny nem pede o item do elemento. [Sala VIP](npcs/sala-vip.md#encantadora)
 - :dart: **Contagem nas missões de caça:** cada monstro abatido de uma missão aparece no chat e em cima do personagem (ex.: Poring: 12/100). As caças do Quadro de Missões agora ficam no diário de missões, no canto direito da tela, como as do Hobota. [Missões](sistemas/missoes.md)
 - :package: **Entregas do Quadro de Missões com quantidade:** diga quantos itens quer entregar (mínimo 20) e a EXP é calculada na hora, sem precisar voltar ao NPC a cada lote. [Missões](sistemas/missoes.md#entregas)

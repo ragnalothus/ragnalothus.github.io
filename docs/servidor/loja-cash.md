@@ -23,6 +23,10 @@ A loja de cash só tem **VIP, Agulha e Linha, cupons e visuais**. As caixas não
 
 Os visuais são os mesmos da [Chapeleira](../sistemas/chapeleira.md): só aparência, sem atributos.
 
+### Provador de Visuais
+
+Quer ver como fica antes de comprar? Fale com o **Provador de Visuais** na Central do Aventureiro. Ele mostra os visuais da aba Limited da semana e veste o que você escolher no seu personagem, só para ver (nada é equipado). A lista dele troca junto com a aba toda segunda. Ao sair, sua aparência volta ao normal.
+
 ## Como conseguir cash (ROPs)
 
 Nenhuma troca de moedas ou bandeiras dá ROPs, e nenhum evento ou PvP dá cash. O cash vai ser comprado (a compra ainda vai abrir; o aviso sai nas [Novidades](../novidades.md)).
