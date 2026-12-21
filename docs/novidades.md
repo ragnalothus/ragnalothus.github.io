@@ -4,6 +4,8 @@ Tudo o que entrou no servidor, do mais novo para o mais antigo.
 
 ## 21/12/2026
 
+- :dart: **Contagem nas missões de caça:** cada monstro abatido de uma missão aparece no chat e em cima do personagem (ex.: Poring: 12/100). As caças do Quadro de Missões agora ficam no diário de missões, no canto direito da tela, como as do Hobota. [Missões](sistemas/missoes.md)
+- :package: **Entregas do Quadro de Missões com quantidade:** diga quantos itens quer entregar (mínimo 20) e a EXP é calculada na hora, sem precisar voltar ao NPC a cada lote. [Missões](sistemas/missoes.md#entregas)
 - :scroll: **Pergaminho de Refino +10 corrigido:** agora o pergaminho só é gasto quando o equipamento é refinado. Se você desistir, fechar a janela ou não estiver com um equipamento que aceite o pergaminho, ele continua no inventário.
 
 ## 20/12/2026
