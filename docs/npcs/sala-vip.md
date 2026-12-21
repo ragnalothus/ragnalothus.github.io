@@ -38,7 +38,7 @@ Armas e equipamentos das lojas oficiais, a preço normal, e consumíveis da clas
 
 ## Encantadora
 
-Encanta a arma por **1 hora** com o elemento escolhido. Custa zeny + 1 item (até o **nível 70** não precisa do item, só do zeny):
+Encanta a arma por **1 hora** com o elemento escolhido. Custa zeny + 1 item. **Até o nível 80 é grátis**: não paga zeny nem precisa do item. Acima do 80:
 
 | Elemento | Zeny | Item |
 |---|---|---|
