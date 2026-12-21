@@ -2,6 +2,10 @@
 
 Tudo o que entrou no servidor, do mais novo para o mais antigo.
 
+## 21/12/2026
+
+- :scroll: **Pergaminho de Refino +10 corrigido:** agora o pergaminho só é gasto quando o equipamento é refinado. Se você desistir, fechar a janela ou não estiver com um equipamento que aceite o pergaminho, ele continua no inventário.
+
 ## 20/12/2026
 
 - :world_map: **Mapas dos Orcs na Teleportadora:** Vila dos Orcs (Orc Lady) e Campo dos High Orcs.
